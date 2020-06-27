@@ -1,7 +1,5 @@
 Welcome to the open2x-bootloader wiki!
 
-To install the bootloader, copy it to the root of your SD card, and hold Start+Select while booting the GPH u-boot. The same binary works on F100 and F200 units.
-
 # Features
 * Can load kernels from SD and NAND
 * Slightly faster to boot than the GPH u-boot
@@ -11,6 +9,15 @@ To install the bootloader, copy it to the root of your SD card, and hold Start+S
 * Serial command line interface
 * Supports all MMC and SD([XH]C)? cards I can obtain
 * Can load patched u-boot from SD (download these [here](https://github.com/Orkie/patched-gph-uboot/releases/))
+
+# How to install
+To install the bootloader, copy it to the root of your SD card, and hold Start+Select while booting the GPH u-boot. The same binary works on F100 and F200 units.
+
+If you wish to flash another bootloader, you'll need to do this through the GPH u-boot for now. Grab one of the patched binaries, and launch it from open2x-bootloader, while holding Start+Select.
+
+# How to use
+
+It's obvious
 
 # See it running!
 ![Photo of open2x-bootloader running on F100s and F200](https://raw.githubusercontent.com/Orkie/open2x-bootloader/master/docs/running.jpg)
