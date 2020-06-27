@@ -24,6 +24,11 @@ You can run o2x and kernel img files directly from SD, you can also flash a kern
 
 ### interpreters.ini
 
+If you create an interpreters.ini file in the root of your SD card, the filer can also execute other file types. It works a little like the shebang in a UNIX file.
+
+The file can have up to 128 interpreters registered, one per line. A line is of the format: <code>ext=/path/to/interpreter.o2x</code>
+
+
 ## Command line
 
 # See it running!
