@@ -39,5 +39,37 @@ Which would allow you to select .py files directly from the filer. The path to t
 
 ## Command line
 
+If you connect your UART to a serial terminal emulator like putty or minicom (when using minicom I also have to set 'Add Carridge Ret', U and 'Add linefeed', A) set up with the same 115200 8N1 settings as are needed for the stock u-boot and Linux, you'll be presented with the following on boot:
+
+<pre>
+<code>
+**********************************
+Open2x Bootloader v1.0
+**********************************
+Auto boot NAND: off
+Auto boot SD: off
+**********************************
+#
+</code>
+</pre>
+
+Type 'help' and hit return to see the available commands:
+
+<pre>
+<code>
+# help                                                                    
+ls [path]              - Lists directory contents                         
+run [path]             - Runs a file
+md[whb] [addr]         - Displays the value of a memory address as a 32, 16 or 8 bit value
+mw[whb] [addr] [value] - Writes a value to a memory address
+xm                     - Receives an runs an o2x via xmodem                     
+kernel                 - Boots kernel from NAND                                 
+flash [path]           - Flash a kernel file to NAND                            
+help                   - Displays this message
+</code>
+</pre>
+
+If you want to launch an o2x file (up to 1MB in size) via XMODEM, type <code>xm</code>, hit return and then start sending the file (Ctrl-A S in minicom). The executable will be launched as soon as it has been received. This isn't very quick, but it works fine for small executables. You're better off using JTAG if you can for development but this is unreliable on my units.
+
 # See it running!
 ![Photo of open2x-bootloader running on F100s and F200](https://raw.githubusercontent.com/Orkie/open2x-bootloader/master/docs/running.jpg)
