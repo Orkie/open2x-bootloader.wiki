@@ -91,17 +91,17 @@ There are a couple of autoboot settings which can be bypassed by holding the R b
 NOTE! This will NOT work on a Wiz, Caanoo, or 'F300' (which is the same hardware as these machines), only on the original MMSP2-powered GP2X.
 
 ## GP2X
-*First edition MK1 F100
-*MK2 F100
-*F200(b)
+ * First edition MK1 F100
+ * MK2 F100
+ * F200(b)
 
 ## Cards
-*QUMOX 2GB SD (SD 2.x)
-*ScanDisk Ultra 16GB SDHC
-*ScanDisk Ultra 64GB SDXC
-*Canon 16M MMC
-*Canon 32M SD (SD 1.x)
-*Integral 512M SD (SD 2.x)
+ * QUMOX 2GB SD (SD 2.x)
+ * ScanDisk Ultra 16GB SDHC
+ * ScanDisk Ultra 64GB SDXC
+ * Canon 16M MMC
+ * Canon 32M SD (SD 1.x)
+ * Integral 512M SD (SD 2.x)
 
 # If it all goes horribly wrong
 I haven't personally had any failures while installing this on any of my test machines, however you may be less lucky and it can brick your GP2X. You install this bootloader at your own risk.
