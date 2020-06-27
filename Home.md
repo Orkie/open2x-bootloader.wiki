@@ -11,6 +11,8 @@ Welcome to the open2x-bootloader wiki!
 * Can load patched u-boot from SD (download these [here](https://github.com/Orkie/patched-gph-uboot/releases/))
 
 # How to install
+**WARNING! If this goes wrong, it can brick your GP2X. You can generally unbrick them using JTAG, but it can be difficult and frustrating. You install this bootloader at your own risk.**
+
 To install the bootloader, copy it to the root of your SD card, and hold Start+Select while booting the GPH u-boot. The same binary works on F100 and F200 units.
 
 If you wish to flash another bootloader, you'll need to do this through the GPH u-boot for now. Grab one of the patched binaries, and launch it from open2x-bootloader, while holding Start+Select.
@@ -89,14 +91,21 @@ There are a couple of autoboot settings which can be bypassed by holding the R b
 NOTE! This will NOT work on a Wiz, Caanoo, or 'F300' (which is the same hardware as these machines), only on the original MMSP2-powered GP2X.
 
 ## GP2X
-First edition MK1 F100
-MK2 F100
-F200(b)
+*First edition MK1 F100
+*MK2 F100
+*F200(b)
 
 ## Cards
-QUMOX 2GB SD (SD 2.x)
-ScanDisk Ultra 16GB SDHC
-ScanDisk Ultra 64GB SDXC
-Canon 16M MMC
-Canon 32M SD (SD 1.x)
-Integral 512M SD (SD 2.x)
+*QUMOX 2GB SD (SD 2.x)
+*ScanDisk Ultra 16GB SDHC
+*ScanDisk Ultra 64GB SDXC
+*Canon 16M MMC
+*Canon 32M SD (SD 1.x)
+*Integral 512M SD (SD 2.x)
+
+# If it all goes horribly wrong
+I haven't personally had any failures while installing this on any of my test machines, however you may be less lucky and it can brick your GP2X. You install this bootloader at your own risk.
+
+If it does go wrong, a lot of units seem to have unreliable JTAG, but you can normally get it to work eventually. You could then use run.sh to load the bootloader into memory, and attempt to flash again.
+
+You'll need a JTAG adapter and breakout board to do this, I have [board designs](https://gp2x.dev/devboard/) for one on my website.
