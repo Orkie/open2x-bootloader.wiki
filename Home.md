@@ -7,7 +7,7 @@ Welcome to the open2x-bootloader wiki!
 * Can load bare metal o2x binaries
 * Can receive bare metal binaries via serial XMODEM
 * Serial command line interface
-* Supports all MMC and SD([XH]C)? cards I can obtain
+* Supports all MMC and SD([XH]C)? cards I can obtain (formatted as FAT12/16/32, NOT exFAT)
 * Can load patched u-boot from SD (download these [here](https://github.com/Orkie/patched-gph-uboot/releases/))
 
 # How to install
