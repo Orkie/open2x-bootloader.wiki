@@ -11,7 +11,7 @@ Welcome to the open2x-bootloader wiki!
 * Can load patched u-boot from SD (download these [here](https://github.com/Orkie/patched-gph-uboot/releases/))
 
 # How to install
-**WARNING! If this goes wrong, it can brick your GP2X. You can generally unbrick them using JTAG, but it can be difficult and frustrating. You install this bootloader at your own risk.**
+**WARNING! If this goes wrong, it can brick your GP2X. You can generally unbrick them using JTAG (see below), but it can be difficult and frustrating. You install this bootloader at your own risk.**
 
 To install the bootloader, copy it to the root of your SD card, and hold Start+Select while booting the GPH u-boot. The same binary works on F100 and F200 units.
 
