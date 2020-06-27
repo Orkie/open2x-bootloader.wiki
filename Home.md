@@ -81,6 +81,22 @@ There are a couple of autoboot settings which can be bypassed by holding the R b
 * Autoboot from NAND will cause the GP2X to automatically run Linux when it is turned on.
 * Autoboot from SD will try to find an autoboot.o2x file in the root of the SD card and run it, if not found you'll be dropped to the menu.
 
-
 # See it running!
 ![Photo of open2x-bootloader running on F100s and F200](https://raw.githubusercontent.com/Orkie/open2x-bootloader/master/docs/running.jpg)
+
+# Tested hardware
+
+NOTE! This will NOT work on a Wiz, Caanoo, or 'F300' (which is the same hardware as these machines), only on the original MMSP2-powered GP2X.
+
+## GP2X
+First edition MK1 F100
+MK2 F100
+F200(b)
+
+## Cards
+QUMOX 2GB SD (SD 2.x)
+ScanDisk Ultra 16GB SDHC
+ScanDisk Ultra 64GB SDXC
+Canon 16M MMC
+Canon 32M SD (SD 1.x)
+Integral 512M SD (SD 2.x)
