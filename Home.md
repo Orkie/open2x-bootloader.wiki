@@ -28,6 +28,14 @@ If you create an interpreters.ini file in the root of your SD card, the filer ca
 
 The file can have up to 128 interpreters registered, one per line. A line is of the format: <code>ext=/path/to/interpreter.o2x</code>
 
+For example if you had for argument's sake a Python interpreter installed at /python/run.o2x, you might register an interpreter for .py files like this:
+<pre>
+<code>
+py=sd:/python/run.o2x
+</code>
+</pre>
+
+Which would allow you to select .py files directly from the filer. The path to the file you are trying to launch is passed to the interpreter in <code>argv[1]</code>.
 
 ## Command line
 
