@@ -71,5 +71,16 @@ help                   - Displays this message
 
 If you want to launch an o2x file (up to 1MB in size) via XMODEM, type <code>xm</code>, hit return and then start sending the file (Ctrl-A S in minicom). The executable will be launched as soon as it has been received. This isn't very quick, but it works fine for small executables. You're better off using JTAG if you can for development but this is unreliable on my units.
 
+## Settings
+
+There are a few settings which can be configured. These are stored in the final block of the bootloader region of NAND (0x7FE00). They can be reset at any time to default by booting while holding both L and R while powering on the GP2X and holding until your end up at the bootloader menu.
+
+### Autoboot
+There are a couple of autoboot settings which can be bypassed by holding the R button while powering on the GP2X until you end up at the bootloader menu.
+
+* Autoboot from NAND will cause the GP2X to automatically run Linux when it is turned on.
+* Autoboot from SD will try to find an autoboot.o2x file in the root of the SD card and run it, if not found you'll be dropped to the menu.
+
+
 # See it running!
 ![Photo of open2x-bootloader running on F100s and F200](https://raw.githubusercontent.com/Orkie/open2x-bootloader/master/docs/running.jpg)
